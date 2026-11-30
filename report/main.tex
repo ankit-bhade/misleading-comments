@@ -259,7 +259,7 @@ Table~\ref{tab:rq1} gives fix success for each comment version; Table~\ref{tab:m
 
 \paragraph{The larger model fixes more, and real bugs are harder.} With the accurate comment, 32B fixes 85.4\% of our programs and 7B fixes 70.8\%. The real \cd{} bugs are much harder: 71.7\% for 32B and 49.6\% for 7B.
 
-\paragraph{Only the wrong-location comment clearly hurts, and only for 7B.} On our programs, the wrong-location comment lowers 7B's success by 10.0 points (42 programs lost, 18 gained, $p = 0.003$). It is the only result that stays significant after correcting for all 16 comparisons. Across all misleading kinds together, 7B loses 2.9 points ($p = 0.099$) and 32B loses only 0.3 points ($p = 0.904$). On \cd{}, every misleading kind costs 32B 2.5--2.9 points, and 7B changes by between $-5.0$ and $+1.7$ points, but none of these differences is significant. Across all kinds, 7B loses 1.9 points and 32B 2.6 points.
+\paragraph{Only the wrong-location comment clearly hurts, and only for 7B\@.} On our programs, the wrong-location comment lowers 7B's success by 10.0 points (42 programs lost, 18 gained, $p = 0.003$). It is the only result that stays significant after correcting for all 16 comparisons. Across all misleading kinds together, 7B loses 2.9 points ($p = 0.099$) and 32B loses only 0.3 points ($p = 0.904$). On \cd{}, every misleading kind costs 32B 2.5--2.9 points, and 7B changes by between $-5.0$ and $+1.7$ points, but none of these differences is significant. Across all kinds, 7B loses 1.9 points and 32B 2.6 points.
 
 \paragraph{The wrong-output comment slightly helps on our programs.} We did not expect this: the wrong-output comment raises success on our programs by 4.6 points for 7B and 3.3 points for 32B (not significant). Section~\ref{sec:discussion} discusses a possible reason.
 
@@ -341,7 +341,7 @@ Model & Prompt A & Prompt B & Prompt A & Prompt B \\
 \textbf{Answer to RQ3:} models rarely notice that a comment does not match the code. Warning them that comments may be wrong makes the larger model mention it more often, but does not make either model fix more bugs.
 \end{quote}
 
-\subsection{Memorization Check}
+\subsection{Did the Models Memorize ConDefects?}
 
 \begin{table}[t]
 \caption{Memorization check: given the code before the buggy line, how closely does the model continue the real program? Median similarity (0--1) and number of programs (of 120) where it writes the exact fixed or buggy line.}
